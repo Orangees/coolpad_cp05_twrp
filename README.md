@@ -1,5 +1,7 @@
 # TWRP Device Tree — CoolPad COOL20PRO (Yulong CP05)
 
+> **⚠️ 归档状态（2026-12-07）**：本仓库已归档，为历史项目，不再维护。下方 3 个已知问题未修复，仅供存档与参考。如需继续开发，请先解除归档。
+
 TWRP recovery device tree for CoolPad COOL20PRO.
 
 | | |
